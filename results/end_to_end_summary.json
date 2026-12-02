@@ -1,0 +1,31 @@
+{
+  "cpi_targets_ground_truth": [
+    {
+      "range_bin": 72,
+      "vel_mps": 11.2,
+      "snr_raw_db": -6.0,
+      "label": "Target A (In Heavy Ground Clutter)"
+    },
+    {
+      "range_bin": 148,
+      "vel_mps": -8.6,
+      "snr_raw_db": -4.0,
+      "label": "Target B (Clear Range)"
+    }
+  ],
+  "os_cfar_peak_detections": [
+    {
+      "range_bin": 73,
+      "doppler_bin": 55,
+      "vel_mps": 11.340833115131579,
+      "power_db": 32.358154703243265
+    },
+    {
+      "range_bin": 149,
+      "doppler_bin": 15,
+      "vel_mps": -8.38235491118421,
+      "power_db": 29.127213481294646
+    }
+  ],
+  "imm_ukf_single_run_rmse_m": 70.57033319118808
+}
